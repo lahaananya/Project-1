@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Ananya</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            font-family: Arial, sans-serif;
+            color: #f8f7ff;
+
+            background:
+                radial-gradient(ellipse at 18% 20%, rgba(119, 76, 255, .30), transparent 36%),
+                radial-gradient(ellipse at 82% 78%, rgba(0, 219, 210, .20), transparent 34%),
+                linear-gradient(135deg, #080b18, #111a32 55%, #090f20);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+            padding: 50px;
+            text-align: center;
+
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 30px;
+
+            background: rgba(255,255,255,.08);
+            backdrop-filter: blur(18px);
+
+            box-shadow: 0 30px 100px rgba(0,0,0,.42);
+        }
+
+        h1 {
+            font-size: 55px;
+            background: linear-gradient(100deg, #fff, #c4b5fd, #67e8f9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        p {
+            color: #b8c2d9;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        h2 {
+            color: #c4b5fd;
+            margin-top: 30px;
+        }
+
+        nav {
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            color: #67e8f9;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            border-radius: 25px;
+            background: linear-gradient(100deg, #c4b5fd, #67e8f9);
+            color: #101629;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media(max-width: 600px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <h1>About Me ✨</h1>
+
+        <p>
+            Hi! My name is Ananya.
+            Welcome to my little corner of the internet.
+        </p>
+
+        <p>
+            I am a Data Engineer who loves exploring technology,
+            learning new skills and solving problems.
+            I enjoy discovering how data, technology and
+            creativity come together.
+        </p>
+
+        <h2>My Interests</h2>
+
+        <p>
+            Data Engineering | Python | SQL |
+            Azure | Databricks | Learning New Things
+        </p>
+
+        <h2>My Philosophy</h2>
+
+        <p>
+            I believe in staying curious, being consistent
+            and growing a little every single day.
+        </p>
+
+        <a href="contact.html" class="button">
+            Contact Me →
+        </a>
+
+    </div>
+
+</body>
+</html>
